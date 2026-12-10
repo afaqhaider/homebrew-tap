@@ -1,6 +1,6 @@
 cask "app-manager" do
-  version "0.5.1"
-  sha256 "847fc8cc8c5f574534b9beaba2aedd74e900be77c134b22c2546522dac664bfe"
+  version "0.5.2"
+  sha256 "411791f3758a313d7c23db962f06de512d4ddfe922b448bf94c1aca7279ea219"
 
   url "https://github.com/afaqhaider/app-manager-releases/releases/download/v#{version}/App-Manager-#{version}-arm64.dmg"
   name "App Manager"
